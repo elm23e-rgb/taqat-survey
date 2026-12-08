@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light">
+<title>اختياراتكم لمنظومة طاقات</title>
+<link rel="icon" href="../assets/khitam-mark.png">
+<link rel="apple-touch-icon" href="../assets/khitam-mark.png">
+<meta name="description" content="اختيارات جمعية طاقات الشبابية على نطاق التنفيذ">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://survey.khitamdx.com/choices/">
+<meta property="og:title" content="اختياراتكم لمنظومة طاقات">
+<meta property="og:description" content="بعد اختيار ما يناسبكم، اضغطوا إرسال">
+<meta property="og:image" content="https://survey.khitamdx.com/assets/khitam-mark.png">
+<meta property="og:locale" content="ar_SA">
+<style>
+@font-face{font-family:'ThmDisp';font-weight:700;src:url('../fonts/thmanyahserifdisplay-Bold.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'ThmText';font-weight:400;src:url('../fonts/thmanyahseriftext-Regular.woff2') format('woff2');font-display:swap}
+@font-face{font-family:'ThmText';font-weight:700;src:url('../fonts/thmanyahseriftext-Bold.woff2') format('woff2');font-display:swap}
+:root{
+  color-scheme:light;
+  --bg:#F4F1EA; --surface:#FFFFFF; --fg:#2B2421; --mute:#675A53; --line:#E2DBCD;
+  --deep:#883C4E; --deep-hover:#6E2F3E; --brand:#883C4E; --gold:#A8946C; --on-deep:#FBF7F1; --err:#C0271D; --ok:#3F8F3A;
+  --hero:#883C4E; --hero-fg:#FBF7F1; --hero-mute:#ECDADD;
+  --display:'ThmDisp','Tahoma',serif; --body:'ThmText','Tahoma',serif;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:17px;line-height:1.8;padding-block:0 40px}
+h1,h2,h3{font-family:var(--display);font-weight:700;margin:0;text-wrap:balance}
+.in{max-width:780px;margin:0 auto;padding-inline:max(16px,env(safe-area-inset-left,0px))}
+.mast{background:#fff;border-bottom:3px solid var(--gold)}
+.mast .in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:14px}
+.mast img{display:block;height:58px;width:auto;max-width:46%;object-fit:contain}
+.kh{display:flex;align-items:center;gap:10px;min-width:0}
+.kh img{height:42px}
+.kh b{font-family:var(--display);font-size:22px;color:#5E3A1E;line-height:1.1;display:block}
+.kh small{display:block;font-size:12.5px;color:#6F5A46}
+.hero{background:var(--hero);color:var(--hero-fg)}
+.hero .in{padding-block:30px 28px;display:flex;flex-direction:column;gap:8px}
+.hero .kick{font-size:15px;color:var(--hero-mute)}
+.hero h1{font-size:clamp(22px,5.4vw,32px);line-height:1.5}
+.hero p{margin:0;font-size:18px;color:var(--hero-mute)}
+main.in{display:flex;flex-direction:column;gap:26px;padding-top:28px}
+form,.done{background:var(--surface);border:1px solid var(--line);border-radius:18px;padding:26px;display:flex;flex-direction:column;gap:24px}
+@media (max-width:600px){form,.done{padding:18px}}
+.sec h2{font-size:22px;color:var(--deep);display:flex;align-items:center;gap:10px}
+.sec h2::before{content:"";width:9px;height:9px;background:var(--gold);transform:rotate(45deg);flex:none}
+.sec p{margin:2px 0 0;color:var(--mute);font-size:15.5px}
+.q{display:flex;flex-direction:column;gap:8px;padding-top:18px;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0;padding-top:0}
+.ttl{font-family:var(--display);font-weight:700;font-size:18.5px;line-height:1.6}
+.hint{font-size:15px;color:var(--mute);line-height:1.7}
+input[type=text]{font:inherit;color:var(--fg);background:var(--bg);border:1.5px solid var(--line);border-radius:12px;padding:11px 14px;width:100%}
+input[type=text]:focus{outline:0;border-color:var(--brand);box-shadow:0 0 0 3px color-mix(in srgb,var(--brand) 22%,transparent)}
+.q.bad input[type=text]{border-color:var(--err)}
+.q.bad .chip span{border-color:var(--err)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{position:relative;display:inline-flex}
+.chip input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.chip span{display:inline-flex;align-items:center;padding:7px 16px;border:1.5px solid var(--line);border-radius:999px;background:var(--bg);font-size:16px;line-height:1.6;cursor:pointer;transition:background .15s,border-color .15s,color .15s}
+.chip input:checked + span{background:var(--deep);color:var(--on-deep);border-color:var(--deep)}
+.chip input:focus-visible + span{outline:2px solid var(--brand);outline-offset:2px}
+.send{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+button{font-family:var(--display)}
+button.primary{font-weight:700;font-size:18px;background:var(--brand);color:var(--on-deep);border:0;border-radius:12px;padding:12px 34px;cursor:pointer;transition:background .15s}
+button.primary:hover{background:var(--deep-hover)}
+button.primary:disabled{opacity:.6;cursor:default}
+button:focus-visible{outline:2px solid var(--brand);outline-offset:3px}
+.status{font-size:15px;color:var(--mute)}.status.bad{color:var(--err)}
+.done{align-items:flex-start}
+.done .ok{width:54px;height:54px;border-radius:50%;background:var(--ok);display:grid;place-items:center}
+.done .ok svg{width:28px;height:28px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.done h2{font-size:28px}
+.done p{margin:0;color:var(--mute)}
+.done a{color:var(--deep);font-family:var(--display);font-weight:700;text-decoration:none;border-bottom:1px solid var(--gold)}
+.foot{font-size:13.5px;color:var(--mute);text-align:center}
+@media (prefers-reduced-motion:reduce){.chip span,button.primary{transition:none}}
+</style>
+</head>
+<body>
+<header class="mast">
+  <div class="in">
+    <div class="kh"><img src="../assets/logo-deep.png" alt=""><div><b>خِطام</b><small>حلول أعمال</small></div></div>
+    <img src="../assets/taqat-logo.png" alt="جمعية طاقات الشبابية">
+  </div>
+</header>
+
+<section class="hero">
+  <div class="in">
+    <span class="kick">جمعية طاقات الشبابية · نطاق التنفيذ</span>
+    <h1>اختياراتكم لمنظومة طاقات</h1>
+    <p>بعد اختيار ما يناسبكم، اضغطوا إرسال لتصلنا اختياراتكم.</p>
+  </div>
+</section>
+
+<main class="in">
+  <form id="f" novalidate>
+    <div class="q" id="q-name">
+      <label class="ttl" for="name">الاسم</label>
+      <input type="text" id="name" autocomplete="name" maxlength="120">
+    </div>
+
+    <div class="sec">
+      <h2>بدائل مقترحة</h2>
+      <p>بدائل للمرحلة الحالية، ويُنفَّذ الأصل لاحقًا بإذن الله.</p>
+    </div>
+    <div id="alts"></div>
+
+    <div class="sec">
+      <h2>استفسارات</h2>
+      <p>ثلاثة أسئلة قصيرة.</p>
+    </div>
+    <div id="qs"></div>
+
+    <div class="send">
+      <button class="primary" type="submit" id="go">إرسال</button>
+      <span class="status" id="st" role="status"></span>
+    </div>
+  </form>
+
+  <section class="done" id="done" hidden tabindex="-1">
+    <div class="ok"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+    <h2>وصلت اختياراتكم، شكرًا لكم</h2>
+    <p>سنتواصل معكم قريبًا. وللتواصل المباشر: <a href="https://wa.me/966566840680"><bdi dir="ltr">+966 56 684 0680</bdi></a></p>
+  </section>
+
+  <p class="foot">خِطام · حلول أعمال</p>
+</main>
+
+<script>
+/* بعد نشر تطبيق الويب (README) ضع رابطه هنا */
+var ENDPOINT = '';
+
+var ALTS = [
+  { k: 'powerbi',  t: 'Power BI',                  d: 'البديل: لوحات تفاعلية للجمعية والإدارة والمشروع.' },
+  { k: 'whatsapp', t: 'واتساب الرسمي',              d: 'البديل: إشعارات وبريد ورسائل نصية، وزر يفتح محادثة واتساب.' },
+  { k: 'social',   t: 'السحب الآلي من المنصات',     d: 'البديل: سحب آلي من يوتيوب، ولصق رابط بقية المنصات.' },
+  { k: 'ai',       t: 'الذكاء الاصطناعي',           d: 'البديل: تنبيهات آلية عند تأخر موعد أو انخفاض إنجاز، ثم وكيل المهام لاحقًا.' },
+  { k: 'esign',    t: 'التوقيع الإلكتروني المعتمد', d: 'البديل: اعتماد داخل النظام باسم المعتمِد وتاريخه.' }
+];
+var QS = [
+  { k: 'search', t: 'هل يكفيكم البحث بالعنوان والتصنيف والوسوم؟', o: ['يكفينا', 'نرغب بالبحث داخل نص الملفات'] },
+  { k: 'acc',    t: 'هل يتيح نظامكم المحاسبي الربط المباشر؟', o: ['يتيح الربط', 'لا يتيح', 'لا نعلم'], text: { k: 'accName', p: 'اسم النظام المحاسبي' } },
+  { k: 'data',   t: 'هل لديكم بيانات برامج سابقة لقياس العائد الاجتماعي؟', o: ['نعم لدينا', 'لا'] }
+];
+var $ = function (id) { return document.getElementById(id); };
+
+function block(item, opts) {
+  var q = document.createElement('div'); q.className = 'q'; q.id = 'q-' + item.k;
+  var t = document.createElement('span'); t.className = 'ttl'; t.textContent = item.t; q.appendChild(t);
+  if (item.d) { var d = document.createElement('span'); d.className = 'hint'; d.textContent = item.d; q.appendChild(d); }
+  var box = document.createElement('div'); box.className = 'chips'; box.setAttribute('role', 'radiogroup'); box.setAttribute('aria-label', item.t);
+  opts.forEach(function (o) {
+    var l = document.createElement('label'); l.className = 'chip';
+    var i = document.createElement('input'); i.type = 'radio'; i.name = item.k; i.value = o;
+    var s = document.createElement('span'); s.textContent = o;
+    l.appendChild(i); l.appendChild(s); box.appendChild(l);
+  });
+  q.appendChild(box);
+  if (item.text) {
+    var x = document.createElement('input'); x.type = 'text'; x.id = item.text.k; x.maxLength = 120;
+    x.placeholder = item.text.p; x.setAttribute('aria-label', item.text.p); q.appendChild(x);
+  }
+  return q;
+}
+ALTS.forEach(function (a) { $('alts').appendChild(block(a, ['نوافق على البديل', 'نرغب بالأصل الآن'])); });
+QS.forEach(function (a) { $('qs').appendChild(block(a, a.o)); });
+
+function pick(k) { var c = document.querySelector('input[name="' + k + '"]:checked'); return c ? c.value : ''; }
+function setStatus(t, bad) { var s = $('st'); s.textContent = t || ''; s.className = 'status' + (bad ? ' bad' : ''); }
+
+$('f').addEventListener('submit', async function (e) {
+  e.preventDefault();
+  var keys = ALTS.concat(QS).map(function (a) { return a.k; });
+  var bad = false, first = null;
+  [{ k: 'name', v: $('name').value.trim() }].concat(keys.map(function (k) { return { k: k, v: pick(k) }; })).forEach(function (x) {
+    var el = $('q-' + x.k); var miss = !x.v; el.classList.toggle('bad', miss);
+    if (miss) { bad = true; if (!first) first = el; }
+  });
+  if (bad) { setStatus('أكملوا البنود المظللة.', true); first.scrollIntoView({ block: 'center', behavior: 'smooth' }); return; }
+  if (!ENDPOINT) { setStatus('لم يُفعَّل استلام الاختيارات بعد.', true); return; }
+  var r = { name: $('name').value.trim(), accName: $('accName').value.trim() };
+  keys.forEach(function (k) { r[k] = pick(k); });
+  $('go').disabled = true; setStatus('جارٍ الإرسال…');
+  try {
+    await fetch(ENDPOINT, { method: 'POST', mode: 'no-cors', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify(r) });
+    $('f').hidden = true; $('done').hidden = false; $('done').focus({ preventScroll: true });
+    $('done').scrollIntoView({ block: 'start', behavior: 'smooth' });
+  } catch (err) { $('go').disabled = false; setStatus('تعذّر الإرسال، حاولوا مرة أخرى.', true); }
+});
+</script>
+</body>
+</html>
