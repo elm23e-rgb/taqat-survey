@@ -4,7 +4,7 @@
  * الخطوات في README.md.
  */
 var HEADERS = [
-  'التاريخ', 'الاسم', 'Power BI', 'واتساب الرسمي', 'السحب الآلي من المنصات',
+  'التاريخ', 'Power BI', 'واتساب الرسمي', 'السحب الآلي من المنصات',
   'الذكاء الاصطناعي', 'التوقيع الإلكتروني المعتمد', 'البحث', 'الربط المحاسبي المباشر',
   'اسم النظام المحاسبي', 'بيانات برامج سابقة'
 ];
@@ -22,7 +22,7 @@ function doPost(e) {
       sheet.setRightToLeft(true);
     }
     sheet.appendRow([
-      new Date(), clean(d.name), clean(d.powerbi), clean(d.whatsapp), clean(d.social),
+      new Date(), clean(d.powerbi), clean(d.whatsapp), clean(d.social),
       clean(d.ai), clean(d.esign), clean(d.search), clean(d.acc), clean(d.accName), clean(d.data)
     ]);
     return json({ ok: true });
